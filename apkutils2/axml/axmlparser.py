@@ -2,8 +2,8 @@ from struct import pack, unpack
 from xml.dom import minidom
 from xml.sax.saxutils import escape
 
-from apkutils.axml import public
-from apkutils.axml.chunk import BuffHandle, StringPoolChunk
+from apkutils2.axml import public
+from apkutils2.axml.chunk import BuffHandle, StringPoolChunk
 
 # AXML FORMAT #
 # Translated from

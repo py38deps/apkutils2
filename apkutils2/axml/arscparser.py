@@ -1,7 +1,7 @@
 from struct import pack, unpack
 import collections
 
-from apkutils.axml.chunk import BuffHandle, StringPoolChunk
+from apkutils2.axml.chunk import BuffHandle, StringPoolChunk
 
 # RES_NULL_TYPE = 0x0000
 # RES_STRING_POOL_TYPE = 0x0001

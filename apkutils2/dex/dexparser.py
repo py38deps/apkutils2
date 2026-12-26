@@ -14,9 +14,9 @@
 
 import array
 
-from apkutils.dex.byteio import Reader
-from apkutils.dex.dalvik import parseBytecode
-from apkutils.dex.util import signExtend
+from apkutils2.dex.byteio import Reader
+from apkutils2.dex.dalvik import parseBytecode
+from apkutils2.dex.util import signExtend
 
 NO_INDEX = 0xFFFFFFFF
 

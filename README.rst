@@ -1,7 +1,7 @@
 
-apkutils 
-.. image:: https://badge.fury.io/py/apkutils.svg
-   :target: https://badge.fury.io/py/apkutils
+apkutils2 
+.. image:: https://badge.fury.io/py/apkutils2.svg
+   :target: https://badge.fury.io/py/apkutils2
    :alt: PyPI version
  
 .. image:: https://img.shields.io/github/license/mashape/apistatus.svg
@@ -17,21 +17,21 @@ Install and Test
 
 .. code-block::
 
-   $ pip install apkutils
+   $ pip install apkutils2
 
 Or
 
 .. code-block::
 
-   $ pip install git+https://github.com/codeskyblue/apkutils
+   $ pip install git+https://github.com/codeskyblue/apkutils2
 
 Usage
 ^^^^^
 
 .. code-block::
 
-   $ python -m apkutils -h
-   usage: apkutils [-h] [-m] [-s] [-f] p
+   $ python -m apkutils2 -h
+   usage: apkutils2 [-h] [-m] [-s] [-f] p
 
    positional arguments:
      p           path
@@ -46,7 +46,7 @@ GUI tool
 
 .. code-block::
 
-   $ python -m apkutils.gui
+   $ python -m apkutils2.gui
    # Click Bind
 
 Right click an ``*.apk`` file. Select ``APK Parser``. You will see
@@ -55,12 +55,12 @@ Reference
 ^^^^^^^^^
 
 
-* apkutils\axml from `mikusjelly/axmlparser <https://github.com/mikusjelly/axmlparser>`_ 
+* apkutils2\axml from `mikusjelly/axmlparser <https://github.com/mikusjelly/axmlparser>`_ 
   .. image:: https://img.shields.io/badge/project-unmaintained-red.svg
      :target: https://img.shields.io/badge/project-unmaintained-red.svg
      :alt: Project unmaintained
 
-* apkutils\dex from `google/enjarify <https://github.com/google/enjarify>`_
+* apkutils2\dex from `google/enjarify <https://github.com/google/enjarify>`_
 
 Genreate README.rst
 -------------------

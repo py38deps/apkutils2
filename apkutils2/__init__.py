@@ -5,14 +5,14 @@ import xml
 import zipfile
 
 import xmltodict
-from apkutils import apkfile
-from apkutils.axml.arscparser import ARSCParser
-from apkutils.axml.axmlparser import AXML
-from apkutils.dex.dexparser import DexFile
-from apkutils.manifest import Manifest
+from apkutils2 import apkfile
+from apkutils2.axml.arscparser import ARSCParser
+from apkutils2.axml.axmlparser import AXML
+from apkutils2.dex.dexparser import DexFile
+from apkutils2.manifest import Manifest
 from cigam import Magic
 
-__VERSION__ = '0.5.3'
+__VERSION__ = '1.0.0'
 
 
 class APK:
@@ -253,7 +253,7 @@ class APK:
                         data = zf.read(name)
                         mine = Magic(data).get_type()
                         if mine != 'txt':
-                            from apkutils.cert import Certificate
+                            from apkutils2.cert import Certificate
                             cert = Certificate(data)
                             self.certs = cert.get()
         except Exception as e:

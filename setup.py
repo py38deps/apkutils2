@@ -8,14 +8,14 @@ def read(fname):
 
 
 setup(
-    name="apkutils-patch",
+    name="apkutils2",
 
-    version="0.5.4",
+    version="1.0.0",
 
     description=("Utils for parsing apk."),
     # long_description=read('README.md'),
 
-    url="https://github.com/codeskyblue/apkutils",
+    url="https://github.com/codeskyblue/apkutils2",
 
     author="mikusjelly, codeskyblue",
     author_email="mikusjelly@gmail.com, codeskyblue@gmail.com",

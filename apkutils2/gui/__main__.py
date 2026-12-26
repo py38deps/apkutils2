@@ -7,7 +7,7 @@ import ctypes
 import sys
 import argparse
 import os
-import apkutils
+import apkutils2
 import pathlib
 
 
@@ -65,7 +65,7 @@ def main(path):
     root = tk.Tk()
 
     if path:
-        apk = apkutils.APK(path)
+        apk = apkutils2.APK(path)
         mf = apk.manifest
         grid = TKList()
         grid.add_row(tk.Label(text="Filename"), os.path.basename(path))

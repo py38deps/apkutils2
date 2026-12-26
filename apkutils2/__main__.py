@@ -1,7 +1,7 @@
 import argparse
 import binascii
 
-from apkutils import __VERSION__, APK
+from apkutils2 import __VERSION__, APK
 
 
 def main(args):
@@ -29,7 +29,7 @@ def main(args):
 
 if __name__ == '__main__':
 
-    _parser = argparse.ArgumentParser(prog='apkutils', description=None)
+    _parser = argparse.ArgumentParser(prog='apkutils2', description=None)
     _parser.add_argument('p', help='path')
     _parser.add_argument('-m', action='store_true',
                          help='Show manifest', required=False)

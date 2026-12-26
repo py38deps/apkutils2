@@ -14,7 +14,7 @@
 
 import struct
 
-from apkutils.dex.util import signExtend
+from apkutils2.dex.util import signExtend
 
 
 class Reader:

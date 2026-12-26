@@ -1,7 +1,7 @@
 import os
 import unittest
 
-from apkutils import APK
+from apkutils2 import APK
 
 
 class TestAPK(unittest.TestCase):

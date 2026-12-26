@@ -4,11 +4,11 @@ import zipfile
 from collections import OrderedDict
 
 import xmltodict
-from apkutils.axml.arscparser import ARSCParser
+from apkutils2.axml.arscparser import ARSCParser
 
 import os
 
-from apkutils import APK
+from apkutils2 import APK
 
 file_path = os.path.abspath(os.path.join(
     os.path.dirname(__file__), "..", 'data', 'test'))
